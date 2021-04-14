@@ -58,3 +58,37 @@ As detailed in our Mission Statement, Vanilla's primary focus is to build a high
 * You are expected to have made a good faith effort to obtain the best gear you can reasonably get outside of raids.  We do not require nor endorse constant dungeon spam to get every single piece of gear with exactly the right stats, but a full set of level 68-70 blues is expected by the time we start raiding serious content.  
 * All gear earned in raid must be fully gemmed and enchanted.  A failure to gem and enchant a piece of raid gear by the next raid will disqualify you from further loot until the issue has been addressed.  Movement Speed to boots is a non-negotiable enchant.  You may be asked to adjust your enchanting/gemming as needed if it is determined that you simply don't have enough stamina to survive unavoidable raid AOE.
 * **TL;DR: Show up on time, with consumables, fully gemmed and enchanted, and at least a modicum of an idea of what you are supposed to be doing when we zone in.**
+
+## Required Add-ons
+
+Required add-ons will vary based on role. Basic encounter information will be shared through Exorsus Raid Tools, though, so everyone will need to have that installed.
+
+You will need some sort of boss timer mod, such as Deadly Boss Mods.  Expect to update this mod daily, especially in the first weeks.
+
+Damage-dealing classes are required to have a threat meter and have some way of being alerted instantly when they have aggro.  This is optional for healing classes but strongly encouraged.  "I didn't know I had aggro" gets you sent back to Onyxia for remedial raiding class.
+
+Healers will also need LibHealComm or whatever incarnation is being used for BC.  They will also need to have Grid2 or another raid frame add-on that meets all the following criteria:
+
+* Displays raid members with their name, sorted by group, colored by class
+* Displays raid member health/health deficit by bar and text
+* Displays incoming heals via an explicit indicator and via a lower opacity "fill" bar in the deficit area
+* Displays relevant dispellable debuffs via indicators in some way
+* Has the option to display **high priority** raid debuffs as center icons or other EXPLICITLY VISIBLE means
+* Displays aggro indicators, preferably as a red-outline frame indicator
+
+Basic Grid2 and ElvUI profiles will be made available as a starting point for those that are interested.
+
+Additionally, an add-on to track the presence and duration remaining of class-specific raid buffs on all raiders will be required. 
+
+For Paladins, that will be PallyPower. Priests and druids need to have a separate add-on, Weak Aura, or the functionality built into their raid frames.
+
+Any buff-providing class (Priest/Paladins/Druids especially) should be viscerally aware of the status of their buffs on all raid members at all times.  Buffs are a huge part of raid utility and it is expected that the utility be properly used and managed.
+
+----
+
+Raid encounter strategies are divided up by phase and maintained at the links below.
+[Phase 1](https://vanilla.guildtag.com/wiki/phase-1/)
+[Phase 2](https://vanilla.guildtag.com/wiki/phase-2/)
+[Phase 3](https://vanilla.guildtag.com/wiki/phase-3/)
+[Phase 4](https://vanilla.guildtag.com/wiki/phase-4/)
+[Phase 5](https://vanilla.guildtag.com/wiki/phase-5/)
