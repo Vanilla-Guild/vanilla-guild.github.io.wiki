@@ -86,9 +86,9 @@ Any buff-providing class (Priest/Paladins/Druids especially) should be viscerall
 
 ----
 
-Raid encounter strategies are divided up by phase and maintained at the links below.
-[Phase 1](https://vanilla.guildtag.com/wiki/phase-1/)
-[Phase 2](https://vanilla.guildtag.com/wiki/phase-2/)
-[Phase 3](https://vanilla.guildtag.com/wiki/phase-3/)
-[Phase 4](https://vanilla.guildtag.com/wiki/phase-4/)
-[Phase 5](https://vanilla.guildtag.com/wiki/phase-5/)
+Raid encounter strategies are divided up by phase and maintained at the links below.  
+[Phase 1](https://vanilla.guildtag.com/wiki/phase-1/)  
+[Phase 2](https://vanilla.guildtag.com/wiki/phase-2/)  
+[Phase 3](https://vanilla.guildtag.com/wiki/phase-3/)  
+[Phase 4](https://vanilla.guildtag.com/wiki/phase-4/)  
+[Phase 5](https://vanilla.guildtag.com/wiki/phase-5/)  
