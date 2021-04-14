@@ -2,7 +2,6 @@
 
 The Wiki is where we maintain important guild information like guild structure, policies, expectations, and current encounter strategies.
 
-Vanilla - Guild Information
 # Guild Overview
  ## Intent
 The intent of Vanilla is to provide a haven for a group of like-minded players interested in working together to overcome challenges as a team. We strive to promote and enable high performance play and achieve excellence at end-game raiding. We seek to uphold and exemplify our values in every interaction to foster and nurture a more healthy MMO community.
